@@ -52,10 +52,10 @@ The analysis is performed using **Python, SQL, and Power BI**, and results are p
 
 ## 📈 Key Insights
 
-* Highest revenue generated from: **[Add Top Category]**
-* Peak sales observed in: **[Add Month]**
-* Top performing state: **[Add State]**
-* Average order value: **[Add Value]**
+* Highest revenue generated 
+* Peak sales observed 
+* Top performing state
+* Average order value
 
 ---
 
@@ -84,7 +84,8 @@ ecommerce-sales-project/
 
 ## 📸 Dashboard Preview
 
-(Add your screenshot here: dashboard.png)
+<img width="1186" height="661" alt="Screenshot 2026-04-08 121630" src="https://github.com/user-attachments/assets/3fd812e1-7549-4ce2-9639-928caf2d6cbe" />
+
 
 ---
 
